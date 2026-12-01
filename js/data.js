@@ -37,7 +37,7 @@ const SITE_DATA = {
 
     // РЕЗЮМЕ: вставьте сюда прямую ссылку на PDF (например, с Google Drive
     // или Яндекс.Диска — важно, чтобы ссылка вела сразу на скачивание/просмотр файла)
-    resumeLink: "https://drive.google.com/file/d/1WvkAP__VcJYnncAP9h9KL-y0YXt-pz1p/view?usp=drive_link",
+    resumeLink: "https://drive.google.com/file/d/1h4kg8Bz_8ZIhTnPKfyllonDT68lEhI9I/view?usp=drive_link",
   },
 
   /* ------------------------------------------------------------------
